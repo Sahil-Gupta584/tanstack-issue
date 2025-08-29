@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* button {
+  @apply bg-[#FD366E] text-white; */
+/* } */
+:root[data-theme="dark"] {
+  /* --heroui-colors-primary: #FD366E; */
+}
+
+@config "../../tailwind.config.js";
